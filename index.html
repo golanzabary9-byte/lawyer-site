@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>משרד עורכי דין</title>
+  <title>עו"ד דרור | משרד עורכי דין</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -12,36 +12,106 @@
 </head>
 <body class="pb-16 md:pb-0 flex flex-col min-h-screen">
 
+  <!-- תפריט עליון -->
   <div id="site-header"></div>
 
   <main class="flex-grow">
-    <section class="bg-navy text-white py-20 px-4 text-center relative overflow-hidden">
-      <div class="max-w-3xl mx-auto">
-        <p class="text-gold text-sm tracking-widest uppercase mb-3 font-medium" data-config="firmTitle"></p>
-        <h1 class="font-luxury text-4xl md:text-6xl font-bold mb-6 leading-tight" data-config="lawyerName"></h1>
-        <p class="text-slate-300 text-lg md:text-xl mb-10 font-light" data-config="tagline"></p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="#small-claim" class="bg-gold text-navy font-bold px-8 py-4 rounded shadow-lg transition">
-            הגשת בקשה לתביעה קטנה
-          </a>
-          <a href="#videos" class="border border-gold text-gold hover:bg-gold hover:text-navy font-medium px-8 py-4 rounded transition">
-            צפייה בסרטוני ייעוץ
-          </a>
+
+    <!-- 1. אזור פתיחה יוקרתי (Hero) עם תמונת עורך הדין -->
+    <section class="bg-navy text-white py-14 md:py-24 px-4 border-b-2 border-gold/40">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-10 md:gap-12 items-center">
+
+        <!-- טקסט וכפתורי פעולה -->
+        <div class="md:col-span-7 text-center md:text-right">
+          <span id="hero-badge" class="inline-block bg-gold/15 border border-gold/40 text-gold text-xs md:text-sm font-medium px-4 py-1.5 rounded-full mb-5"></span>
+          <p class="text-slate-300 text-sm md:text-base tracking-wide mb-2" data-config="firmTitle"></p>
+          <h1 class="font-luxury text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight text-white" data-config="lawyerName"></h1>
+          <p class="text-slate-300 text-base sm:text-lg md:text-xl mb-9 font-light leading-relaxed max-w-2xl mx-auto md:mx-0" data-config="tagline"></p>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <a href="#small-claim" class="bg-gold text-navy font-bold px-8 py-4 rounded-lg shadow-lg transition text-center">
+              הגשת בקשה לתביעה קטנה
+            </a>
+            <a id="cta-whatsapp" href="#" target="_blank" rel="noopener" class="border border-gold text-gold hover:bg-gold hover:text-navy font-medium px-8 py-4 rounded-lg transition text-center">
+              תיאום שיחה בוואטסאפ
+            </a>
+          </div>
         </div>
+
+        <!-- תמונת הפרופיל של דרור -->
+        <div class="md:col-span-5 flex justify-center">
+          <div class="relative w-64 sm:w-72 md:w-80">
+            <div class="absolute -inset-2 rounded-2xl border border-gold/40 pointer-events-none"></div>
+            <img
+              id="lawyer-portrait"
+              src=""
+              alt="תמונת עורך הדין"
+              class="relative w-full aspect-[4/5] object-cover object-top rounded-2xl shadow-2xl border-2 border-gold bg-navy-light"
+            >
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <section class="max-w-4xl mx-auto px-4 py-16 text-center">
-      <div class="bg-white border border-slate-200 rounded-xl p-8 shadow-sm">
-        <h2 class="font-luxury text-2xl font-bold text-navy mb-3">השלד המודולרי באוויר</h2>
-        <p class="text-slate-600">כאן נבנה בשלב הבא את חלקי השיווק, התמחויות המשרד, סרטוני היוטיוב/אינסטגרם וטופס התביעה הקטנה.</p>
+    <!-- 2. אזור אודות -->
+    <section id="about" class="scroll-mt-24 max-w-5xl mx-auto px-4 py-16 md:py-20">
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 shadow-sm">
+        <div class="text-center md:text-right mb-8">
+          <h2 id="about-title" class="font-luxury text-3xl md:text-4xl font-bold text-navy mb-2"></h2>
+          <p id="about-subtitle" class="text-gold font-medium text-base md:text-lg"></p>
+        </div>
+        <div id="about-paragraphs" class="space-y-4 mb-10"></div>
+        <div id="about-highlights" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
       </div>
     </section>
+
+    <!-- 3. תחומי עיסוק -->
+    <section id="services" class="scroll-mt-24 max-w-6xl mx-auto px-4 py-12 md:py-16">
+      <div class="text-center mb-12">
+        <h2 id="services-title" class="font-luxury text-3xl md:text-4xl font-bold text-navy mb-3"></h2>
+        <p id="services-subtitle" class="text-slate-500 text-base md:text-lg"></p>
+      </div>
+      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </section>
+
+    <!-- 4. איך עובד התהליך -->
+    <section class="bg-navy text-white py-16 md:py-20 px-4 mt-8">
+      <div class="max-w-6xl mx-auto">
+        <h2 id="process-title" class="font-luxury text-3xl md:text-4xl font-bold text-center text-white mb-12"></h2>
+        <div id="process-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 5. המלצות לקוחות -->
+    <section class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+      <h2 id="testimonials-title" class="font-luxury text-3xl md:text-4xl font-bold text-navy text-center mb-12"></h2>
+      <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- 6. אזורי שמירה לשלבים 3 ו-4 (סרטונים + תביעה קטנה) -->
+    <section id="videos" class="scroll-mt-24 max-w-6xl mx-auto px-4 py-8">
+      <div class="bg-white border border-dashed border-gold/60 rounded-2xl p-8 text-center">
+        <h2 class="font-luxury text-2xl font-bold text-navy mb-2">סרטוני ייעוץ משפטי (שלב 3)</h2>
+        <p class="text-slate-500 text-sm">בשלב הבא נוסיף כאן את גלריית סרטוני היוטיוב והאינסטגרם של דרור.</p>
+      </div>
+    </section>
+
+    <section id="small-claim" class="scroll-mt-24 max-w-6xl mx-auto px-4 py-8">
+      <div class="bg-white border border-dashed border-gold/60 rounded-2xl p-8 text-center">
+        <h2 class="font-luxury text-2xl font-bold text-navy mb-2">טופס הגשת בקשה לתביעה קטנה (שלב 4)</h2>
+        <p class="text-slate-500 text-sm">בשלב 4 נוסיף כאן את הטופס האינטראקטיבי עם אפשרות צירוף קבצים מהסמארטפון.</p>
+      </div>
+    </section>
+
   </main>
 
+  <!-- תחתית עמוד וסרגל מובייל -->
   <div id="site-footer"></div>
   <div id="mobile-sticky-bar"></div>
 
+  <!-- מנועי האתר -->
   <script src="js/layout.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>
