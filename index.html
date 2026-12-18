@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>משרד עורכי דין</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="pb-16 md:pb-0 flex flex-col min-h-screen">
+
+  <div id="site-header"></div>
+
+  <main class="flex-grow">
+    <section class="bg-navy text-white py-20 px-4 text-center relative overflow-hidden">
+      <div class="max-w-3xl mx-auto">
+        <p class="text-gold text-sm tracking-widest uppercase mb-3 font-medium" data-config="firmTitle"></p>
+        <h1 class="font-luxury text-4xl md:text-6xl font-bold mb-6 leading-tight" data-config="lawyerName"></h1>
+        <p class="text-slate-300 text-lg md:text-xl mb-10 font-light" data-config="tagline"></p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#small-claim" class="bg-gold text-navy font-bold px-8 py-4 rounded shadow-lg transition">
+            הגשת בקשה לתביעה קטנה
+          </a>
+          <a href="#videos" class="border border-gold text-gold hover:bg-gold hover:text-navy font-medium px-8 py-4 rounded transition">
+            צפייה בסרטוני ייעוץ
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-4 py-16 text-center">
+      <div class="bg-white border border-slate-200 rounded-xl p-8 shadow-sm">
+        <h2 class="font-luxury text-2xl font-bold text-navy mb-3">השלד המודולרי באוויר</h2>
+        <p class="text-slate-600">כאן נבנה בשלב הבא את חלקי השיווק, התמחויות המשרד, סרטוני היוטיוב/אינסטגרם וטופס התביעה הקטנה.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="mobile-sticky-bar"></div>
+
+  <script src="js/layout.js"></script>
+</body>
+</html>
