@@ -1,9 +1,10 @@
 {
-  "lawyerName": "עו\"ד ישראל ישראלי",
+  "lawyerName": "עו\"ד שרעבי דרור",
   "firmTitle": "משרד עורכי דין וייצוג משפטי",
-  "tagline": "ייצוג משפטי מדויק, אישי ובלתי מתפשר",
-  "phone": "050-0000000",
-  "whatsappNumber": "972500000000",
-  "email": "office@example.com",
-  "address": "מגדלי העסקים, תל אביב"
+  "tagline": "ייצוג משפטי מדויק, אישי ובלתי מתפשר – מהייעוץ הראשוני ועד להשגת התוצאה",
+  "lawyerImage": "images/dror.jpg",
+  "phone": "0505355562",
+  "whatsappNumber": "0505355562",
+  "email": "swlaw2015@gmail.com",
+  "address": "פתי תקווה,רחוב בזל 10 "
 }
