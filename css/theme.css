@@ -1,0 +1,29 @@
+:root {
+  --color-navy: #0F172A;
+  --color-navy-light: #1E293B;
+  --color-gold: #C5A059;
+  --color-gold-hover: #B08D48;
+  --color-cream: #F8FAFC;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Heebo', sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-navy);
+}
+
+.font-luxury {
+  font-family: 'Frank Ruhl Libre', serif;
+}
+
+.bg-navy { background-color: var(--color-navy); }
+.bg-navy-light { background-color: var(--color-navy-light); }
+.text-navy { color: var(--color-navy); }
+.text-gold { color: var(--color-gold); }
+.bg-gold { background-color: var(--color-gold); }
+.bg-gold:hover { background-color: var(--color-gold-hover); }
+.border-gold { border-color: var(--color-gold); }
